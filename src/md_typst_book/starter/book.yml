@@ -1,0 +1,8 @@
+# Book file: one per book. See docs/book-file.md for every key.
+title: My Book
+author: Your Name
+source: book.md
+theme: plain
+trim: [6in, 9in]
+credits: |
+  Cover illustration by ...

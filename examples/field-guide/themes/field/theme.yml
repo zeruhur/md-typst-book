@@ -1,0 +1,10 @@
+description: Example theme that extends plain with Barlow and a rule under chapter titles
+extends: plain
+options:
+  font: Barlow
+  heading_font: Barlow Cnd     # BarlowCondensed-*.ttf, renamed by the build (see docs/themes.md)
+  font_size: 10pt
+  leading: 0.6em
+  chapter_size: 28pt
+  title_size: 40pt
+  accent: "#2f5d50"

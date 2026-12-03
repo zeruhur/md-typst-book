@@ -1,0 +1,28 @@
+description: Neutral book theme with Typst's embedded fonts (no font files needed)
+
+# Defaults for the book file's `options`. Lengths are written as in Typst
+# (0.75in, 10.5pt); a theme that extends this one inherits them.
+options:
+  font: Libertinus Serif
+  heading_font: Libertinus Serif
+  mono_font: DejaVu Sans Mono
+  font_size: 10.5pt
+  leading: 0.62em
+  paragraph_spacing: 0.9em
+  first_line_indent: 0pt
+  justify: true
+  margins:
+    inside: 0.75in
+    outside: 0.625in
+    top: 0.75in
+    bottom: 0.875in
+  title_page: true        # title page, then contents and credits page
+  contents: true
+  contents_title: Contents
+  contents_depth: 1
+  chapter_start: next     # next or odd (chapters open on a right-hand page)
+  chapter_drop: 1.2in     # space above a chapter title
+  chapter_size: 22pt
+  title_size: 30pt
+  footer: true
+  footer_size: 8.5pt
