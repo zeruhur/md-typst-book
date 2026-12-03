@@ -1,0 +1,30 @@
+# A sample book that shows most features: two source files, a custom theme
+# that extends `plain`, a diagram, a plate, a cover, and back matter.
+title: Field Guide
+subtitle: A sampler for md-typst-book
+series: Sampler
+author: Jane Doe
+year: 2026
+lang: en
+source:
+  - chapters/01-markdown.md
+  - chapters/02-pages.md
+theme: field
+themes: [themes]
+trim: [6in, 9in]
+bleed: 0.125in
+cover: cover.pdf
+credits: |
+  Diagram and plate drawn with Python for this sample.
+  Set in Barlow (SIL Open Font License).
+license: |
+  This sample is released under the MIT License, like md-typst-book.
+plates:
+  - image: images/contours.png
+    before: Pages and plates
+back_matter:
+  - notes.typ
+  - component: also-by
+    data: also-by.yml
+options:
+  chapter_start: next

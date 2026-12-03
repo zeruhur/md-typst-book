@@ -1,0 +1,9 @@
+heading: Also available
+groups:
+  - group: Guides
+    titles:
+      - name: Pocket Guide
+        note: coming soon
+        blurb: A shorter guide in a smaller trim size, to show that the trim is a setting.
+      - name: Field Guide, Second Edition
+        blurb: The same sources, another theme. Change one line in the book file.
